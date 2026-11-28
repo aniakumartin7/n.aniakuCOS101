@@ -1,0 +1,9 @@
+/Users/nnabuezeaniakumartin/Documents/n.aniakuCOS101/week-14/globacom_project/src/target/debug/deps/crypto_common-34922b2efd332895.d: /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crypto-common-0.2.2/src/lib.rs /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crypto-common-0.2.2/src/hazmat.rs /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crypto-common-0.2.2/src/../README.md
+
+/Users/nnabuezeaniakumartin/Documents/n.aniakuCOS101/week-14/globacom_project/src/target/debug/deps/libcrypto_common-34922b2efd332895.rlib: /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crypto-common-0.2.2/src/lib.rs /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crypto-common-0.2.2/src/hazmat.rs /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crypto-common-0.2.2/src/../README.md
+
+/Users/nnabuezeaniakumartin/Documents/n.aniakuCOS101/week-14/globacom_project/src/target/debug/deps/libcrypto_common-34922b2efd332895.rmeta: /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crypto-common-0.2.2/src/lib.rs /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crypto-common-0.2.2/src/hazmat.rs /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crypto-common-0.2.2/src/../README.md
+
+/Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crypto-common-0.2.2/src/lib.rs:
+/Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crypto-common-0.2.2/src/hazmat.rs:
+/Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crypto-common-0.2.2/src/../README.md:

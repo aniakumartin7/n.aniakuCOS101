@@ -1,0 +1,10 @@
+/Users/nnabuezeaniakumartin/Documents/n.aniakuCOS101/week-14/globacom_project/src/target/debug/deps/log-ce9395a9adfeb764.d: /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/lib.rs /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/macros.rs /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/serde.rs /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/__private_api.rs
+
+/Users/nnabuezeaniakumartin/Documents/n.aniakuCOS101/week-14/globacom_project/src/target/debug/deps/liblog-ce9395a9adfeb764.rlib: /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/lib.rs /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/macros.rs /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/serde.rs /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/__private_api.rs
+
+/Users/nnabuezeaniakumartin/Documents/n.aniakuCOS101/week-14/globacom_project/src/target/debug/deps/liblog-ce9395a9adfeb764.rmeta: /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/lib.rs /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/macros.rs /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/serde.rs /Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/__private_api.rs
+
+/Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/lib.rs:
+/Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/macros.rs:
+/Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/serde.rs:
+/Users/nnabuezeaniakumartin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/__private_api.rs:
